@@ -52,7 +52,7 @@ qué hizo la herramienta, qué revisó cada autor y qué se decidió de común a
 
 ## Procedencia de esta versión
 
-Construida desde la rama `lina/contrastes-m4` @ a932b06.
+Construida desde la rama `lina/contrastes-m4` @ 1bcffaa.
 
 | Archivo | Tomado de |
 | --- | --- |

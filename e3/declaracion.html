@@ -473,12 +473,20 @@ completa.</p>
 <p><strong>Lina Margarita Buelvas</strong> (ramas <code class="docutils literal notranslate"><span class="pre">lina/*</span></code>):</p>
 <ul class="simple">
 <li><p>semillas 9 y 10 de los 15 modelos, y el análisis del E2 repetido con diez semillas
-(<code class="docutils literal notranslate"><span class="pre">resultados/semillas_e3/</span></code>);</p></li>
-<li><p>conjuntos adicionales: descarga, selección, preregistro, adaptador y corridas
-(<code class="docutils literal notranslate"><span class="pre">src/conjuntos_adicionales.py</span></code>, <code class="docutils literal notranslate"><span class="pre">src/panel_adicional.py</span></code>, <code class="docutils literal notranslate"><span class="pre">src/corridas_adicionales.py</span></code>), y
-resultados de ILINet;</p></li>
-<li><p>las corridas en GPU de Colab de la familia y de los conjuntos adicionales;</p></li>
-<li><p>[Lina: completar].</p></li>
+(<code class="docutils literal notranslate"><span class="pre">src/semillas_e3.py</span></code>, <code class="docutils literal notranslate"><span class="pre">resultados/semillas_e3/</span></code>);</p></li>
+<li><p>conjuntos adicionales: selección de M4, Dominick e ILINet antes de correr cualquier modelo,
+descarga con hash, adaptador al panel y prueba congelada (<code class="docutils literal notranslate"><span class="pre">src/conjuntos_adicionales.py</span></code>,
+<code class="docutils literal notranslate"><span class="pre">src/panel_adicional.py</span></code>), y su preregistro (<code class="docutils literal notranslate"><span class="pre">preregistro/conjuntos_adicionales.md</span></code>), aprobado
+por Lina el 2026-11-25;</p></li>
+<li><p>la exclusión de Dominick por cómputo, decidida antes de entrenar cualquier modelo en él y
+registrada como desviación en la sección 9 del preregistro;</p></li>
+<li><p>las corridas en GPU de Colab de la familia en ILINet y en M4, repartidas en cuatro partes y dos
+cuentas (<code class="docutils literal notranslate"><span class="pre">src/corridas_adicionales.py</span></code>), y la del modelo original en M4;</p></li>
+<li><p>referencias ingenuas y δ de cada conjunto adicional (<code class="docutils literal notranslate"><span class="pre">src/referencias_adicionales.py</span></code>);</p></li>
+<li><p>unión de las partes de M4, condición 4 de R3 y análisis entre conjuntos
+(<code class="docutils literal notranslate"><span class="pre">src/analisis_conjuntos_e3.py</span></code>, <code class="docutils literal notranslate"><span class="pre">resultados/conjuntos_adicionales/analisis_e3/</span></code>);</p></li>
+<li><p>correcciones del libro, de la ficha del modelo y de la presentación con M4, y publicación del libro
+del 2026-11-29.</p></li>
 </ul>
 <p><strong>Camilo Molina Guerrero</strong> (ramas <code class="docutils literal notranslate"><span class="pre">camilo/*</span></code>, PR #20 a #37):</p>
 <ul class="simple">
@@ -527,9 +535,27 @@ la de λ, la R3 y la selección en validación, quedaron escritas antes de ver l
 deciden, y lo que se vio antes se declara.</p>
 <p>[Camilo: completar qué partes revisó personalmente, línea por línea o en sus resultados, y qué
 corrigió de lo que hizo la herramienta.]</p>
-<p><strong>Lado de Lina.</strong> [Lina: describir el uso de herramientas de IA en su parte.]</p>
-<p><strong>Lo que no hizo ninguna herramienta.</strong> [Completar entre los dos; por ejemplo, la elección del
-problema, las decisiones registradas en <code class="docutils literal notranslate"><span class="pre">DECISIONES.md</span></code> y la sustentación.]</p>
+<p><strong>Lado de Lina.</strong> En el Entregable 3, la herramienta hizo lo siguiente por encargo de Lina:</p>
+<ul class="simple">
+<li><p>escribió el código, las pruebas y los textos de las ramas <code class="docutils literal notranslate"><span class="pre">lina/*</span></code> y de <code class="docutils literal notranslate"><span class="pre">lina/contrastes-m4</span></code>;</p></li>
+<li><p>preparó y lanzó los cuadernos de Colab, vigiló las corridas y las retomó tras los cortes;</p></li>
+<li><p>juntó los resultados de M4 y verificó que no hubiera corridas repetidas ni evaluaciones de la
+prueba sin constancia;</p></li>
+<li><p>redactó los correos de coordinación con Camilo, que Lina revisó antes de enviarlos desde su
+cuenta, y el guion de la sustentación.</p></li>
+</ul>
+<p>Las decisiones fueron de Lina: el reparto de las corridas entre cuentas, la exclusión de Dominick, la
+aprobación del preregistro de los conjuntos adicionales y el tamizaje de la literatura del E1.</p>
+<p>Lina revisó el preregistro de los conjuntos adicionales antes de aprobarlo, el estado de cada corrida
+en Colab y los resultados de M4 antes de unirlos, y leyó cada correo antes de autorizar su envío.
+Corrigió o rechazó propuestas de la herramienta: mantuvo las corridas en Tesla T4 cuando la
+herramienta propuso pasarlas a A100, pidió esperar una GPU en su cuenta en lugar de correr en CPU, y
+dio el permiso de Drive de cada sesión de Colab ella misma.</p>
+<p><strong>Lo que no hizo ninguna herramienta.</strong> La elección del problema y de los datos (el abastecimiento de
+los corredores con los microdatos SIPSA del DANE), las decisiones registradas en <code class="docutils literal notranslate"><span class="pre">DECISIONES.md</span></code>, la
+decisión de tamizaje de cada registro de la literatura, la aprobación de los preregistros, la
+exclusión de Dominick, la aprobación de cada envío y de cada publicación, la sustentación oral y
+estas firmas. [Camilo: confirmar o completar lo que corresponde a su parte.]</p>
 </section>
 <section id="archivo-y-cita">
 <h2>Archivo y cita<a class="headerlink" href="#archivo-y-cita" title="Link to this heading">#</a></h2>
@@ -550,8 +576,8 @@ autores lo aprueben. Hasta entonces, el enlace del DOI no resuelve. La forma de 
 </thead>
 <tbody>
 <tr class="row-even"><td><p>Lina Margarita Buelvas</p></td>
-<td><p></p></td>
-<td><p></p></td>
+<td><p>Lina Margarita Buelvas (firmado)</p></td>
+<td><p>2026-11-29</p></td>
 </tr>
 <tr class="row-odd"><td><p>Camilo Molina Guerrero</p></td>
 <td><p></p></td>
