@@ -444,6 +444,7 @@
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#trabajos-mas-cercanos">3. Trabajos más cercanos</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#declaracion-de-novedad">4. Declaración de novedad</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#limitaciones-de-la-busqueda">5. Limitaciones de la búsqueda</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#repeticion-del-2026-11-30">6. Repetición del 2026-11-30</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#referencias">Referencias</a></li>
 </ul>
             </nav>
@@ -458,8 +459,8 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="revision-de-literatura-y-matriz-de-novedad-del-modelo-original">
 <h1>Revisión de literatura y matriz de novedad del modelo original<a class="headerlink" href="#revision-de-literatura-y-matriz-de-novedad-del-modelo-original" title="Link to this heading">#</a></h1>
-<p>Sigue la sección 6.3 del enunciado. La búsqueda se hizo el <strong>2026-11-28</strong> y hay que repetirla antes de
-la entrega. Los registros completos están en <code class="docutils literal notranslate"><span class="pre">literatura/novedad/</span></code>: las respuestas de cada base, los
+<p>Sigue la sección 6.3 del enunciado. La búsqueda se hizo el <strong>2026-11-28</strong> y se repitió el <strong>2026-11-30</strong>,
+el día de la entrega, con las mismas cadenas (sección 6). Los registros completos están en <code class="docutils literal notranslate"><span class="pre">literatura/novedad/</span></code>: las respuestas de cada base, los
 resúmenes leídos, la búsqueda por citación y la de repositorios, junto con los scripts que las hacen.</p>
 <section id="que-se-busca">
 <h2>1. Qué se busca<a class="headerlink" href="#que-se-busca" title="Link to this heading">#</a></h2>
@@ -679,7 +680,7 @@ entrenamiento o solo aplicación.</p>
 </section>
 <section id="declaracion-de-novedad">
 <h2>4. Declaración de novedad<a class="headerlink" href="#declaracion-de-novedad" title="Link to this heading">#</a></h2>
-<p>Al mejor de nuestro conocimiento, y según la búsqueda descrita del 2026-11-28, no se encontraron
+<p>Al mejor de nuestro conocimiento, y según la búsqueda descrita del 2026-11-28 y su repetición del 2026-11-30, no se encontraron
 estudios que pronostiquen el abastecimiento de alimentos de corredores hacia centrales mayoristas con
 una mezcla de expertos cuya compuerta se supervise con el régimen observado de interrupción del
 objetivo.</p>
@@ -687,7 +688,9 @@ objetivo.</p>
 <li><p><strong>Fuente del mecanismo:</strong> la mezcla de expertos de Jacobs et al. (1991). La adaptación cambia la
 función de pérdida: agrega λ·BCE entre la compuerta y el régimen de la semana pronosticada.</p></li>
 <li><p><strong>Trabajo más cercano:</strong> Wang et al. (2026). También guía el enrutamiento hacia los extremos, pero
-con etiquetas de <em>clustering</em> y solo en una primera etapa.</p></li>
+con etiquetas de <em>clustering</em> y solo en una primera etapa. En la repetición apareció El Mahtout y
+Ziel (2026), que también cambia la pérdida de una mezcla de expertos para series de tiempo, pero
+con pérdidas por experto y no supervisando la compuerta (sección 6).</p></li>
 <li><p><strong>Clasificación:</strong> la diferencia es de <strong>función de pérdida y esquema de entrenamiento</strong>, no solo de
 aplicación.</p></li>
 <li><p><strong>Lo que no es nuevo:</strong> las mezclas de expertos por régimen en series de tiempo son un área muy
@@ -703,18 +706,108 @@ reemplaza la búsqueda en ellas.</p></li>
 <li><p><strong>Profundidad de la revisión:</strong> se revisaron títulos y resúmenes, no textos completos. Cuatro de los
 trabajos cercanos no tienen resumen en OpenAlex: EAME, Deep Statistical Jump Models, Liu (2026) y
 Chen et al. (2026).</p></li>
-<li><p><strong>Pendiente:</strong> repetir la búsqueda antes de la entrega y registrar la fecha.</p></li>
+<li><p><strong>Repetición:</strong> hecha el 2026-11-30 (sección 6). Semantic Scholar volvió a responder 429.</p></li>
 </ul>
+</section>
+<section id="repeticion-del-2026-11-30">
+<h2>6. Repetición del 2026-11-30<a class="headerlink" href="#repeticion-del-2026-11-30" title="Link to this heading">#</a></h2>
+<p>Se corrieron de nuevo los tres scripts con las mismas cadenas: <code class="docutils literal notranslate"><span class="pre">buscar_openalex_arxiv.py</span></code>,
+<code class="docutils literal notranslate"><span class="pre">buscar_openaire.py</span></code> y <code class="docutils literal notranslate"><span class="pre">bola.py</span></code>. Los registros quedan junto a los del 28, con la fecha en el nombre
+(<code class="docutils literal notranslate"><span class="pre">busquedas_2026-11-30.json</span></code>, <code class="docutils literal notranslate"><span class="pre">openaire_2026-11-30.json</span></code> y <code class="docutils literal notranslate"><span class="pre">bola_de_nieve_2026-11-30.json</span></code>).
+Semantic Scholar respondió 429 otra vez.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Cadena</p></th>
+<th class="head"><p>OpenAlex (28 → 30)</p></th>
+<th class="head"><p>arXiv (28 → 30)</p></th>
+<th class="head"><p>OpenAIRE (28 → 30)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>C1</p></td>
+<td><p>1 → 2</p></td>
+<td><p>6 → 6</p></td>
+<td><p>9 → 9</p></td>
+</tr>
+<tr class="row-odd"><td><p>C2</p></td>
+<td><p>77 → 77</p></td>
+<td><p>14 → 14</p></td>
+<td><p>17 → 19</p></td>
+</tr>
+<tr class="row-even"><td><p>C3</p></td>
+<td><p>0 → 1</p></td>
+<td><p>0 → 0</p></td>
+<td><p>0 → 0</p></td>
+</tr>
+<tr class="row-odd"><td><p>C4</p></td>
+<td><p>0 → 0</p></td>
+<td><p>0 → 0</p></td>
+<td><p>2 → 4</p></td>
+</tr>
+<tr class="row-even"><td><p>C5</p></td>
+<td><p>17 → 18</p></td>
+<td><p>0 → 0</p></td>
+<td><p>84 → 85</p></td>
+</tr>
+<tr class="row-odd"><td><p>C6</p></td>
+<td><p>5 → 7</p></td>
+<td><p>0 → 0</p></td>
+<td><p>76 → 77</p></td>
+</tr>
+<tr class="row-even"><td><p>C7</p></td>
+<td><p>1 → 1</p></td>
+<td><p>1 → 1</p></td>
+<td><p>0 → 0</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Se leyeron los títulos nuevos, y el resumen de los tres que tocan el mecanismo o la aplicación. La
+búsqueda por citación no trajo trabajos nuevos.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Trabajo</p></th>
+<th class="head"><p>Qué hace</p></th>
+<th class="head"><p>Diferencia con el modelo original</p></th>
+<th class="head"><p>Categoría</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>El Mahtout y Ziel (2026), arXiv (EliMoE)</p></td>
+<td><p>Mezcla de expertos para series de tiempo. A la pérdida del pronóstico le suma una pérdida por experto, para que cada experto aprenda aunque su peso en la compuerta sea pequeño</p></td>
+<td><p>También cambia la pérdida, y por un motivo parecido: la compuerta sola da poca señal. Pero no supervisa la compuerta ni usa un régimen; aquí el término nuevo es λ·BCE entre la compuerta y el régimen observado</p></td>
+<td><p>Función de pérdida</p></td>
+</tr>
+<tr class="row-odd"><td><p>Li, Deng, Luo y Jiang (2026), <em>Energies</em> (XLTFormer)</p></td>
+<td><p>Enrutamiento por régimen entre expertos heterogéneos para pronóstico de carga, guiado por descriptores del régimen</p></td>
+<td><p>El régimen entra como descriptor que guía el enrutamiento, no como etiqueta que supervisa la compuerta</p></td>
+<td><p>Función de pérdida</p></td>
+</tr>
+<tr class="row-even"><td><p>Ozon, Diogo, Szejka y Reynoso-Meza (2026), IEEE GHTC</p></td>
+<td><p>Alerta de picos de precios de alimentos en Brasil con una mezcla de expertos de XGBoost «consciente del régimen» e inferencia conformal adaptativa</p></td>
+<td><p>Es la aplicación más cercana (alimentos), pero pronostica precios y no abastecimiento, con expertos de <em>boosting</em>. El resumen no dice si la compuerta se supervisa con el régimen</p></td>
+<td><p>Aplicación y mecanismo</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Efecto en la declaración.</strong> La declaración de la sección 4 se mantiene. Hay más trabajos que
+modifican la pérdida de una mezcla de expertos en series de tiempo, y eso confirma que la
+contribución es acotada. No apareció ninguno que supervise la compuerta con el régimen observado del
+objetivo, ni ninguno sobre abastecimiento.</p>
 </section>
 <section id="referencias">
 <h2>Referencias<a class="headerlink" href="#referencias" title="Link to this heading">#</a></h2>
 <ul class="simple">
+<li><p>El Mahtout, B. y Ziel, F. (2026). Fast Training of Mixture-of-Experts for Time Series Forecasting via Expert Loss Integration. <em>arXiv</em>. https://doi.org/10.48550/arxiv.2605.10330</p></li>
 <li><p>Gong, M., Wang, Y., Sun, M. et al. (2026). RegimeMoE-PatchTST: Metocean-Conditioned Mixture of PatchTST Experts for Multi-Step Offshore Wind Power Forecasting. <em>Marine Energy Research</em>. https://doi.org/10.70322/mer.2026.10022</p></li>
 <li><p>Jacobs, R. A., Jordan, M. I., Nowlan, S. J. y Hinton, G. E. (1991). Adaptive Mixtures of Local Experts. <em>Neural Computation</em>, 3(1), 79-87. https://doi.org/10.1162/neco.1991.3.1.79</p></li>
 <li><p>Jin, H., Hong, E., Hyung, Z. et al. (2025). Beyond Hard Sharing: Efficient Multi-Task Speech-to-Text Modeling with Supervised Mixture of Experts. <em>Interspeech 2025</em>. https://doi.org/10.21437/interspeech.2025-643</p></li>
 <li><p>Jordan, M. I. y Jacobs, R. A. (1994). Hierarchical Mixtures of Experts and the EM Algorithm. <em>Neural Computation</em>, 6(2), 181-214. https://doi.org/10.1162/neco.1994.6.2.181</p></li>
 <li><p>Li, L., Xie, B., Sun, L. G. et al. (2026). NEST: Tackling Dataset-Level Distribution Shifts via Regime-Oriented Mixture-of-Experts. <em>IJCAI 2026</em>. https://doi.org/10.24963/ijcai.2026/308</p></li>
+<li><p>Li, J., Deng, Y., Luo, G. y Jiang, Y. X. (2026). XLTFormer: Regime-Adaptive Time–Frequency Expert Routing for Multi-Step Load and Energy Forecasting. <em>Energies</em>, 19(21), 5060. https://doi.org/10.3390/en19215060</p></li>
 <li><p>Lim, B., Arık, S. Ö., Loeff, N. y Pfister, T. (2021). Temporal Fusion Transformers for interpretable multi-horizon time series forecasting. <em>International Journal of Forecasting</em>, 37(4), 1748-1764. https://doi.org/10.1016/j.ijforecast.2021.03.012</p></li>
+<li><p>Ozon, R. H., Diogo, R. A., Szejka, A. L. y Reynoso-Meza, G. (2026). Early Warning System for Food Price Spikes: A Regime-Aware Framework with Social Impact Quantification for Brazil. <em>IEEE Global Humanitarian Technology Conference (GHTC)</em>. https://doi.org/10.1109/ghtc71023.2026.11798178</p></li>
 <li><p>Wang, J., Sanderson, J. y Woo, W. L. (2026). Extreme-Aware Time-Series Forecasting via Weak-Label-Guided Mixture of Experts. <em>Sensors</em>, 26(5), 1571. https://doi.org/10.3390/s26051571</p></li>
 <li><p>Ye, J. y Borde, G. V. (2026). Regime-Gated Residual Mixture-of-Experts for Cross-Sectional Volatility Forecasting. <em>ICAIF 2026</em>. https://doi.org/10.1145/3858063.3858798</p></li>
 <li><p>Yu, X., Zhu, K., Jiang, H. et al. (2026). GPF-EVMoLE: An ETS-Driven Variable Selection and Mixture-of-Experts Framework for Multi-Step Garlic Price Forecasting. <em>Sustainability</em>. https://doi.org/10.3390/su18094404</p></li>
@@ -793,6 +886,7 @@ Chen et al. (2026).</p></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#trabajos-mas-cercanos">3. Trabajos más cercanos</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#declaracion-de-novedad">4. Declaración de novedad</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#limitaciones-de-la-busqueda">5. Limitaciones de la búsqueda</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#repeticion-del-2026-11-30">6. Repetición del 2026-11-30</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#referencias">Referencias</a></li>
 </ul>
   </nav></div>

@@ -52,7 +52,7 @@ qué hizo la herramienta, qué revisó cada autor y qué se decidió de común a
 
 ## Procedencia de esta versión
 
-Construida desde la rama `lina/contrastes-m4` @ 1bcffaa.
+Construida desde la rama `lina/contrastes-m4` @ c6199cf.
 
 | Archivo | Tomado de |
 | --- | --- |
@@ -79,7 +79,7 @@ Construida desde la rama `lina/contrastes-m4` @ 1bcffaa.
 | `experiments/procedencia.md` | `lina/contrastes-m4` @ 1ce88f9 |
 | `experiments/design_log.md` | `lina/contrastes-m4` @ 7443ec7 |
 | `experiments/lipschitz.md` | `lina/contrastes-m4` @ 1ce88f9 |
-| `experiments/novedad.md` | `lina/contrastes-m4` @ 9fe26c9 |
+| `experiments/novedad.md` | `lina/contrastes-m4` @ 3cc81ea |
 | `experiments/tabla_maestra.md` | `lina/contrastes-m4` @ 2aef6d3 |
 | `experiments/determinismo.md` | `lina/contrastes-m4` @ 6437ac7 |
 | `preregistro/conjuntos_adicionales.md` | `lina/contrastes-m4` @ 6d50fc7 |
